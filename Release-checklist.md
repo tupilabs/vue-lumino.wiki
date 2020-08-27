@@ -1,0 +1,5 @@
+- [ ] No pending issues or pull requests
+- [ ] Milestone up to date
+- [ ] Changelog up to date
+- [ ] Build OK
+- [ ] 
