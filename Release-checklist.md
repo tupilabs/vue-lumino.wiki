@@ -6,7 +6,7 @@
 - [ ] `npm login`
 - [ ] `rm -rf dist/`
 - [ ] Update `package.json` version and commit your changes
-- [ ] `yarn run build --optimize`
+- [ ] `yarn run build:bundle`
 - [ ] `npm publish --access public`
 - [ ] `git tag -s $TAG`
 - [ ] `git push --tags`
